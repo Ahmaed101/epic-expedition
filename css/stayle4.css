@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--third-color);
+    font-family: sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+:root {
+  --main-color:#c1aa7f;   
+  --scond-color:#000000;  
+  --third-color:#fff;    
+  --forth-color:rgb(70, 18, 18);
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  display: flex;             
+  flex-direction: column;   
+  height: 100vh;       
+  background-color: var(--scond-color);
+}
+
+
+header {
+    height: 10%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--main-color);
+}
+
+
+.headerr {
+    height: 100%;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.headerr nav ul li {
+    display: inline-block;
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+
+.headerr nav ul li a{
+    text-decoration: none;
+    opacity: 0.5;
+    
+}
+
+.headerr nav ul li a:hover{
+    color:var(--forth-color);
+    opacity: 1;
+}
+
+
+footer {
+    height: 5%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--main-color);
+    flex: 0 0 5%
+}
+.foterr {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.layout{
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: row; 
+  align-items: stretch;
+  justify-content:start;
+  gap: 16px;
+  padding: 16px;
+  min-height: 0;
+}
+
+.media{
+  flex: 1 1 33.333%;
+  order: 1;
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.content{
+  flex: 2 1 66.666%;
+  order: 2;   
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  min-width: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana;
+}
+
+.media img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.content p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.content .title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--main-color);
+}
+
+.content ul {
+  list-style: decimal;
+  margin-left: 20px;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}

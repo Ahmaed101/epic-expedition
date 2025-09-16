@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPIC EXPEDITION</title>
+    <link rel="stylesheet" href="C:\Users\MC\Desktop\epic-expedition\css\style.css">
+</head>
+<body>
+    <header>
+        <div class="headerr">
+            <div class="logo"><h3>Epic Expedition</h3></div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Distination</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Welcome to Epic Expedition</h1>
+        <p> Let us be your virtual guide as you explore the world's wonders</p>
+        <p> connect with diverse cultures, Your adventure begins here!</p>
+        <button type="button">choose your distnation now!</button>
+    </main>
+    <div class="container-image">
+        <div class="card card1"></div>
+        <div class="card card2"></div>
+        <div class="card card3"></div>
+        <div class="card card4"></div>
+        <div class="card card5"></div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,60 @@
+:root {
+  --main-color:#c1aa7f;
+  --scond-color:#000000;
+  --third-color:#fff;
+  --forth-color:rgb(70, 18, 18);
+}
+
+
+body { background-color: var(--scond-color); color: var(--third-color); }
+
+
+.custom-header { background-color: var(--main-color) ; }
+.custom-header .navbar-brand { font-weight: bold; color: var(--third-color) ; }
+.custom-header .nav-link { color: var(--third-color) ; opacity: .6; transition: .3s; }
+.custom-header .nav-link:hover { color: var(--forth-color) ; opacity: 1; }
+.custom-footer { background-color: var(--main-color) ; color: var(--third-color) ; }
+
+
+.epic-card{
+  display: flex;
+  flex-direction: column;
+  background: #111;                 
+  color: var(--third-color);        
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(193,170,127,.35);
+  box-shadow: 0 6px 16px rgba(0,0,0,.35);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.epic-card:hover{ transform: translateY(-6px); box-shadow: 0 12px 28px rgba(0,0,0,.45); }
+
+
+.image_container{
+  width: 100%;
+  aspect-ratio: 16 / 10;           
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.content-card{ padding: 20px; }
+.content-card h3{ margin: 0 0 10px; font-size: 1.25rem; color: var(--main-color); }
+.content-card p{ margin: 0 0 16px; opacity: .85; line-height: 1.5; }
+
+
+.btn-epic{
+  padding: 10px 22px;
+  border: none; border-radius: 999px;
+  background-color: var(--main-color);
+  color: var(--scond-color);
+  font-weight: 600; cursor: pointer;
+  transition: transform .15s ease, background-color .25s ease, color .25s ease;
+}
+.btn-epic:hover{ background-color: var(--forth-color); color: #fff; transform: translateY(-2px); }
+
+
+.card-1 .image_container { background-image: url("../images/Amsterdam1.jfif"); }
+.card-2 .image_container { background-image: url("../images/Barcelona1.jfif"); }
+.card-3 .image_container { background-image: url("../images/Socotra1.jfif"); }
